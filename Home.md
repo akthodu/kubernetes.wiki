@@ -22,5 +22,5 @@ Have applications in cloud use  AAD but users are located in active directory.  
 </p>
 
 
-Have applications in cloud use  AAD but users are located in active directory.  This requires bringing the users from local on prem AD to AAD. **Azue AD Connect**
+Have applications in cloud use  AAD but users are located in active directory.  This requires bringing the users from local on prem AD to AAD. **Azure AD Connect**
 
