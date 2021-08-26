@@ -21,3 +21,6 @@ Hybrid Authentication:
 Have applications in cloud use  AAD but users are located in active directory.  This requires bringing the users from local on prem AD to AAD. **Azue AD Connect**
 </p>
 
+
+Have applications in cloud use  AAD but users are located in active directory.  This requires bringing the users from local on prem AD to AAD. **Azue AD Connect**
+
